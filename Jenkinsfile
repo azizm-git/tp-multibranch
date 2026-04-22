@@ -1,3 +1,3 @@
 node {
-    sh 'echo $BRANCH_NAME'
+    sh 'echo "Branch: $BRANCH_NAME - develop"'
 }
